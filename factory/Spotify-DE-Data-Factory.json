@@ -1,0 +1,16 @@
+{
+	"name": "Spotify-DE-Data-Factory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b69ba2c4-d1b7-4006-ad9c-7cd923dba736",
+		"tenantId": "46519e12-7304-4482-b265-be7e74ef5478"
+	}
+}
