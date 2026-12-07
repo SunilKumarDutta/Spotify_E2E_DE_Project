@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "Spotify-DE-Data-Factory"
+		},
+		"Azure_DataLakeStorage_501_accountKey": {
+			"value": ""
+		},
+		"Azure_SqlDatabase_101_password": {
+			"value": ""
+		},
+		"Azure_DataLakeStorage_501_properties_typeProperties_url": {
+			"value": "https://spotifydestorageaccount.dfs.core.windows.net/"
+		},
+		"Azure_SqlDatabase_101_properties_typeProperties_server": {
+			"value": "spotify-de-server.database.windows.net"
+		},
+		"Azure_SqlDatabase_101_properties_typeProperties_database": {
+			"value": "Spotify_DE_DB"
+		},
+		"Azure_SqlDatabase_101_properties_typeProperties_userName": {
+			"value": "skdutta19"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
